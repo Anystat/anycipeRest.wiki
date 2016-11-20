@@ -1,3 +1,7 @@
+# 0.1.1
+Added multiparams search
+* `/receipts/find?ingredient[]=var1,var2...`
+
 # 0.1.0
 Added base version of service
 
