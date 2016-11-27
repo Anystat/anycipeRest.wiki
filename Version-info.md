@@ -1,5 +1,15 @@
+# 0.2
+**[Feature]:** Multiple parameters search with json request body to `/receipts/find`:
+
+`{"ingredients":["cucumber", "tomato"]}` 
+
+**[Feature]:** Search receipts and ingredients by symbols:
+
+`/receipts/find/{symbols}`
+
+`/ingredients/find/{symbols}`
 # 0.1.1
-Added multiparams search
+**[Feature]:** Added multiple parameters search
 * `/receipts/find?ingredient[]=var1,var2...`
 
 # 0.1.0
