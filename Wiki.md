@@ -11,6 +11,6 @@
 `{"ingredients":["cucumber", "tomato"]}`
 
 ### Find ingredient or receipt by symbol
-* `/receipts/find/{symbol}`
-* `/ingredients/find/{symbol}`
+* `/receipts/find/{symbols}`
+* `/ingredients/find/{symbols}`
 
