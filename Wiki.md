@@ -3,6 +3,7 @@
 * `/receipts/{name}` - find receipt by name
 * `/ingredients` - show all ingredients
 * `/ingredients/{name}` - find ingredient by name
+* `/ingredients/category/{category_name}` - find ingredients by categories
 
 ### Find receipts by multiple ingredients
 1. `/receipts/find?ingredient[]=cucumber,tomato` - find receipt by multiple ingredients
