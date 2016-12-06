@@ -1,3 +1,8 @@
+# 0.2.1
+**[Feature]:** Search ingredients by categories
+
+`/ingredients/category/{category_name}`
+
 # 0.2
 **[Feature]:** Multiple parameters search with json request body to `/receipts/find`:
 
