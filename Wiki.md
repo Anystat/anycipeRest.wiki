@@ -7,8 +7,8 @@
 
 ### Entities pagination
 Be default _**entities_count**_ is 10:
-*`/ingredients/page/{page}?size={entities_count}`
-*`/receipts/page/{page}?size={entities_count}`
+* `/ingredients/page/{page}?size={entities_count}`
+* `/receipts/page/{page}?size={entities_count}`
 
 ### Find receipts by multiple ingredients
 1. `/receipts/find?ingredient[]=cucumber,tomato` - find receipt by multiple ingredients
