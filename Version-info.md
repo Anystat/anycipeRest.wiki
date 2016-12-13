@@ -1,3 +1,9 @@
+# 0.2.2
+**[Feature]:** Added pagination for getAll search. Be default _**entities_count**_ is 10:
+
+`/ingredients/page/{page}?size={entities_count}`
+
+`/receipts/page/{page}?size={entities_count}`
 # 0.2.1
 **[Feature]:** Search ingredients by categories
 
